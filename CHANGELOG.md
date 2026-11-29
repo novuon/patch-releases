@@ -1,5 +1,9 @@
 # Release history
 
+## 0.8.10 — 2026-11-29
+
+MIDI in the Router: a MIDI tab lists your MIDI devices by name and connects them like audio, and virtual devices you make in the Router come back after a restart. The audio engine needs less CPU for the same sound (a plain channel about 44 % less per cycle). Turning the channel filter, the Master EQ or a channel EQ no longer clicks at small buffer sizes, changing the Delay time while it repeats no longer clicks, and the filter sounds the same at 96 kHz as at 48 kHz. Update with the same one line: `curl -fsSL https://get.patchaudio.app | bash`. See the [release page](https://github.com/novuon/patch-releases/releases/tag/v0.8.10) for downloads and notes.
+
 ## 0.8.9 — 2026-11-25
 
 Patch now installs on other Linux distributions too: Ubuntu 24.04 and newer, Linux Mint 22, Debian 13, Fedora 40 and newer, openSUSE Tumbleweed and plain Arch, on PCs and 64-bit ARM, with the system's own package manager. On desktops that don't tile windows, such as GNOME and KDE, a layout opens as one window with its Units side by side; Patch adds a tray menu, shows the Player in the desktop's media controls and follows its light or dark style. Omarchy on ARM (such as Apple Silicon MacBooks) gets its own ready-made Patch. Every setup now includes the Patch themes, each with four wallpapers. An install run by an AI agent or a script, with no setup screen to show, lists the choices and stops instead of picking one for you. Replaced the same day: on Omarchy 4 the first 0.8.9 files installed the version for other distributions, without the Patch themes in Omarchy's theme and wallpaper menus; running the one line again fixes that. Install or update with the same one line: `curl -fsSL https://get.patchaudio.app | bash`. See the [release page](https://github.com/novuon/patch-releases/releases/tag/v0.8.9) for downloads and notes.
