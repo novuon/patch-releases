@@ -2,7 +2,7 @@
 
 ## 0.8.10 — 2026-11-29
 
-MIDI in the Router: a MIDI tab lists your MIDI devices by name and connects them like audio, and virtual devices you make in the Router come back after a restart. The audio engine needs less CPU for the same sound (a plain channel about 44 % less per cycle). Turning the channel filter, the Master EQ or a channel EQ no longer clicks at small buffer sizes, changing the Delay time while it repeats no longer clicks, and the filter sounds the same at 96 kHz as at 48 kHz. Update with the same one line: `curl -fsSL https://get.patchaudio.app | bash`. See the [release page](https://github.com/novuon/patch-releases/releases/tag/v0.8.10) for downloads and notes.
+MIDI in the Router: a MIDI tab lists your MIDI devices by name and connects them like audio, and virtual devices you make in the Router come back after a restart. The audio engine needs less CPU for the same sound (a plain channel about 44 % less per cycle). Turning the channel filter, the Master EQ or a channel EQ no longer clicks at small buffer sizes, changing the Delay time while it repeats no longer clicks, and the filter sounds the same at 96 kHz as at 48 kHz. Replaced on 2 December with fixes for Omarchy 4.6: Patch's windows show the Patch logo on the new floating-window titlebars (they had an empty bar), Close all in the bar's Patch menu closes the menu as every other action does, and the bar's Patch menu takes in Omarchy's own audio menu changes after each Omarchy update; running the one line again gets them. Update with the same one line: `curl -fsSL https://get.patchaudio.app | bash`. See the [release page](https://github.com/novuon/patch-releases/releases/tag/v0.8.10) for downloads and notes.
 
 ## 0.8.9 — 2026-11-25
 
